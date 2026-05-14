@@ -1,4 +1,4 @@
-module github.com/MickaelBergem/dnsstresss
+module github.com/maksim-paskal/dnsstresss
 
 go 1.25.0
 
